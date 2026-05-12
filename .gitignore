@@ -1,0 +1,9 @@
+build/
+*.o
+tmp/
+tape
+tape_test
+input*.txt
+output*.txt
+.vscode/
+.idea/
